@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motor Vehicle Act Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>RTO & MVA Quiz</h1>
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+        </header>
+
+        <div class="quiz-box">
+            <h2 id="question-text">Question text goes here?</h2>
+            <div id="option-container" class="options">
+                </div>
+        </div>
+
+        <div class="controls">
+            <p id="feedback"></p>
+            <button id="next-btn" class="btn" onclick="nextQuestion()" style="display: none;">Next Question</button>
+        </div>
+
+        <div id="result-screen" class="result-screen" style="display: none;">
+            <h2>Quiz Completed!</h2>
+            <p>Your Score: <span id="score">0</span>/<span id="total-questions">0</span></p>
+            <button class="btn" onclick="restartQuiz()">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
